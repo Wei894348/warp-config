@@ -1,3 +1,6 @@
+# WARP + 亚洲免费节点 (2026-12-29)
+# 亚洲节点来自公开聚合 passionsu-su/free-nodes (region/clash)，免费节点不稳定且不可信，勿用于敏感账号。
+# WARP 入口为 Anycast，归属地显示美国，实际出口由运营商路由决定。
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -5,55 +8,402 @@ log-level: info
 ipv6: true
 geodata-mode: true
 geo-auto-update: true
-
 proxies:
-  - name: WARP-1
-    type: wireguard
-    server: 162.159.192.214
-    port: 2408
-    ip: 172.16.0.2
-    ipv6: 2606:4700:110:8b9e:86aa:e2e0:1c74:fa7b
-    private-key: oDn6pkQ4R2krZmwo2mSqom0m2pmGuLumz/JzFgvoGGE=
-    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-    reserved: [228, 245, 117]
-    mtu: 1280
-    remote-dns-resolve: true
-    dns: [1.1.1.1, 8.8.8.8]
-    udp: true
-  - name: WARP-2
-    type: wireguard
-    server: 162.159.192.184
-    port: 2408
-    ip: 172.16.0.2
-    ipv6: 2606:4700:110:8b9e:86aa:e2e0:1c74:fa7b
-    private-key: oDn6pkQ4R2krZmwo2mSqom0m2pmGuLumz/JzFgvoGGE=
-    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-    reserved: [228, 245, 117]
-    mtu: 1280
-    remote-dns-resolve: true
-    dns: [1.1.1.1, 8.8.8.8]
-    udp: true
-  - name: WARP-3
-    type: wireguard
-    server: 162.159.192.227
-    port: 2408
-    ip: 172.16.0.2
-    ipv6: 2606:4700:110:8b9e:86aa:e2e0:1c74:fa7b
-    private-key: oDn6pkQ4R2krZmwo2mSqom0m2pmGuLumz/JzFgvoGGE=
-    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-    reserved: [228, 245, 117]
-    mtu: 1280
-    remote-dns-resolve: true
-    dns: [1.1.1.1, 8.8.8.8]
-    udp: true
-
+- cipher: aes-256-gcm
+  name: 🇭🇰 香港-01
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.44.9
+  type: ss
+- client-fingerprint: chrome
+  name: 🇭🇰 香港-02
+  network: ws
+  port: 48826
+  server: 202.85.53.7
+  servername: 202.85.53.7
+  tls: false
+  type: vless
+  udp: true
+  uuid: c190fa36-269d-4de8-9a34-79125242f061
+  ws-opts:
+    headers:
+      Host: 202.85.53.7
+    path: /?ed=2560
+- name: 🇭🇰 香港-03
+  server: 47.86.198.75
+  port: 80
+  type: vmess
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  alterId: 0
+  cipher: auto
+  tls: false
+  alpn:
+  - ''
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /spn.html
+    headers:
+      Host: realname.chinatelecomhk.com
+  udp: true
+- name: 🇹🇼 台湾-01
+  server: 136.176.200.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇹🇼 台湾-02
+  server: 136.176.200.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇹🇼 台湾-03
+  network: ws
+  password: 9efd3f19-c7cb-4fa9-8d66-0598043597dc
+  port: 443
+  server: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+  sni: zhilegelian444.bpca2026.top
+  type: trojan
+  ws-opts:
+    headers:
+      Host: zhilegelian444.bpca2026.top
+    path: '%2Fimages'
+- cipher: aes-256-gcm
+  name: 🇯🇵 日本-01
+  password: '123456'
+  port: 5555
+  server: 8.216.9.42
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇯🇵 日本-02
+  password: '123456'
+  port: 5555
+  server: 8.216.9.154
+  type: ss
+- name: 🇯🇵 日本-03
+  server: 82.47.148.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- cipher: aes-256-gcm
+  name: 🇯🇵 日本-04
+  password: '123456'
+  port: 5555
+  server: 8.211.130.59
+  type: ss
+- name: 🇯🇵 日本-05
+  network: ws
+  port: 52923
+  server: 140.245.91.236
+  type: vless
+  uuid: f6c628d0-209d-48cd-bf99-627e96138b8e
+  ws-opts:
+    headers:
+      host: 140.245.91.236:52923
+    path: /
+- cipher: aes-256-gcm
+  name: 🇯🇵 日本-06
+  password: '123456'
+  port: 5555
+  server: 8.216.18.170
+  type: ss
+- name: 🇯🇵 日本-07
+  type: ss
+  server: 8.216.3.160
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- cipher: aes-256-gcm
+  name: 🇯🇵 日本-08
+  password: '123456'
+  port: 5555
+  server: 8.209.249.190
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇯🇵 日本-09
+  password: '123456'
+  port: 5555
+  server: 8.211.174.60
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇯🇵 日本-10
+  password: '123456'
+  port: 5555
+  server: 8.209.221.90
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇸🇬 新加坡-01
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.142.9
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇸🇬 新加坡-02
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 91.124.168.9
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇸🇬 新加坡-03
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.47
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇸🇬 新加坡-04
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.106.74
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇸🇬 新加坡-05
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.74
+  type: ss
+- name: 🇸🇬 新加坡-06
+  server: of.interviewpig.xyz
+  port: 443
+  type: vless
+  uuid: 35d4f917-83ff-479e-97f1-a8c83778c33d
+  tls: true
+  alpn:
+  - h2
+  - http/1.1
+  flow: xtls-rprx-vision
+  servername: of.interviewpig.xyz
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 🇸🇬 新加坡-07
+  type: vless
+  server: specialforces.asia
+  port: 443
+  uuid: ced310d4-b55a-484a-a048-7d5151347c55
+  encryption: none
+  tls: true
+  servername: m.zoom.us
+  skip-cert-verify: true
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇸🇬 新加坡-08
+  network: tcp
+  port: 34038
+  server: prem-n1.go-cdn.dev
+  servername: prem.pythoncdn.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0082
+- name: 🇰🇷 韩国-01
+  type: ss
+  server: 177.2.185.199
+  port: 2056
+  cipher: chacha20-ietf-poly1305
+  password: NGmZZD-VDMrdpAkaML3pxBfL
+- name: 🇰🇷 韩国-02
+  network: ws
+  port: 25555
+  server: 152.69.226.63
+  tls: false
+  type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  ws-opts:
+    path: /
+- down: ''
+  fingerprint: ''
+  name: 🇰🇷 韩国-03
+  obfs: ''
+  obfs-password: ''
+  password: f6207505171a5f7e7cb36ae9
+  port: 443
+  server: 158.180.78.108
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria2
+  up: ''
+- name: 🇺🇸 美国-WARP-01
+  type: wireguard
+  server: 162.159.192.214
+  port: 2408
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:8b9e:86aa:e2e0:1c74:fa7b
+  private-key: oDn6pkQ4R2krZmwo2mSqom0m2pmGuLumz/JzFgvoGGE=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 228
+  - 245
+  - 117
+  mtu: 1280
+  remote-dns-resolve: true
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+  udp: true
+- name: 🇺🇸 美国-WARP-02
+  type: wireguard
+  server: 162.159.192.184
+  port: 2408
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:8b9e:86aa:e2e0:1c74:fa7b
+  private-key: oDn6pkQ4R2krZmwo2mSqom0m2pmGuLumz/JzFgvoGGE=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 228
+  - 245
+  - 117
+  mtu: 1280
+  remote-dns-resolve: true
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+  udp: true
+- name: 🇺🇸 美国-WARP-03
+  type: wireguard
+  server: 162.159.192.227
+  port: 2408
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:8b9e:86aa:e2e0:1c74:fa7b
+  private-key: oDn6pkQ4R2krZmwo2mSqom0m2pmGuLumz/JzFgvoGGE=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 228
+  - 245
+  - 117
+  mtu: 1280
+  remote-dns-resolve: true
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+  udp: true
 proxy-groups:
-  - name: WARP优选
-    type: fallback
-    proxies: [WARP-1, WARP-2, WARP-3]
-    url: https://www.gstatic.com/generate_204
-    interval: 300
-
+- name: 🚀 节点选择
+  type: fallback
+  proxies:
+  - 👆 手动选择
+  - 🇺🇸 WARP兜底
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+- name: 👆 手动选择
+  type: select
+  proxies:
+  - ⚡ 亚洲自动最快
+  - 🇭🇰 香港自动
+  - 🇹🇼 台湾自动
+  - 🇯🇵 日本自动
+  - 🇸🇬 新加坡自动
+  - 🇰🇷 韩国自动
+  - 🇺🇸 WARP兜底
+- name: ⚡ 亚洲自动最快
+  type: url-test
+  proxies:
+  - 🇭🇰 香港-01
+  - 🇭🇰 香港-02
+  - 🇭🇰 香港-03
+  - 🇹🇼 台湾-01
+  - 🇹🇼 台湾-02
+  - 🇹🇼 台湾-03
+  - 🇯🇵 日本-01
+  - 🇯🇵 日本-02
+  - 🇯🇵 日本-03
+  - 🇯🇵 日本-04
+  - 🇯🇵 日本-05
+  - 🇯🇵 日本-06
+  - 🇯🇵 日本-07
+  - 🇯🇵 日本-08
+  - 🇯🇵 日本-09
+  - 🇯🇵 日本-10
+  - 🇸🇬 新加坡-01
+  - 🇸🇬 新加坡-02
+  - 🇸🇬 新加坡-03
+  - 🇸🇬 新加坡-04
+  - 🇸🇬 新加坡-05
+  - 🇸🇬 新加坡-06
+  - 🇸🇬 新加坡-07
+  - 🇸🇬 新加坡-08
+  - 🇰🇷 韩国-01
+  - 🇰🇷 韩国-02
+  - 🇰🇷 韩国-03
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+- name: 🇭🇰 香港自动
+  type: url-test
+  proxies:
+  - 🇭🇰 香港-01
+  - 🇭🇰 香港-02
+  - 🇭🇰 香港-03
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+- name: 🇹🇼 台湾自动
+  type: url-test
+  proxies:
+  - 🇹🇼 台湾-01
+  - 🇹🇼 台湾-02
+  - 🇹🇼 台湾-03
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+- name: 🇯🇵 日本自动
+  type: url-test
+  proxies:
+  - 🇯🇵 日本-01
+  - 🇯🇵 日本-02
+  - 🇯🇵 日本-03
+  - 🇯🇵 日本-04
+  - 🇯🇵 日本-05
+  - 🇯🇵 日本-06
+  - 🇯🇵 日本-07
+  - 🇯🇵 日本-08
+  - 🇯🇵 日本-09
+  - 🇯🇵 日本-10
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+- name: 🇸🇬 新加坡自动
+  type: url-test
+  proxies:
+  - 🇸🇬 新加坡-01
+  - 🇸🇬 新加坡-02
+  - 🇸🇬 新加坡-03
+  - 🇸🇬 新加坡-04
+  - 🇸🇬 新加坡-05
+  - 🇸🇬 新加坡-06
+  - 🇸🇬 新加坡-07
+  - 🇸🇬 新加坡-08
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+- name: 🇰🇷 韩国自动
+  type: url-test
+  proxies:
+  - 🇰🇷 韩国-01
+  - 🇰🇷 韩国-02
+  - 🇰🇷 韩国-03
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+- name: 🇺🇸 WARP兜底
+  type: fallback
+  proxies:
+  - 🇺🇸 美国-WARP-01
+  - 🇺🇸 美国-WARP-02
+  - 🇺🇸 美国-WARP-03
+  url: https://www.gstatic.com/generate_204
+  interval: 300
 rules:
-  - GEOIP,CN,DIRECT
-  - MATCH,WARP优选
+- GEOIP,CN,DIRECT
+- MATCH,🚀 节点选择
